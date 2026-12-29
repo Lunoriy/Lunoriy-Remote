@@ -35,6 +35,5 @@ Both need Lunoriy Remote open. With *Reachable when the window is closed* in the
 
 ## For developers
 - `core/` the connection (Rust), `lunoriyremote/host.py` picture and input of the computer that shows, `view.py` the one that watches, `app.py` window and permissions.
-- Tests: `cargo test` in `core`, `bash tests/shell.sh python3 tests/test_app.py <core> <folder>` runs two of them in an invisible GNOME (`ENCODER=x264enc` picks one)
 
 MIT, see [LICENSE](LICENSE).
